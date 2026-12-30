@@ -1,3 +1,10 @@
+import {slots, abc, sum} from './slot.js'
+
+
+console.log(abc)
+console.log(slots)
+console.log(sum(3,4))
+
 const clinic = "dr ahmed";
 const freeslot = 3;
 

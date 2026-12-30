@@ -1,0 +1,7 @@
+{
+    "name": "Clinic App",
+    "version": "1.0.0",
+    "description": "Clinic app for patient",
+    "main": "app.js",
+    "type": "module"
+}
