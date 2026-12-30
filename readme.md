@@ -1,5 +1,1 @@
-# Clinic Booking
-
-## Tech Stack
- # React
- # Node
+# clinic-booking
